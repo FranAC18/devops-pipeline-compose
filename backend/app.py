@@ -1,4 +1,4 @@
-from http.server import BaseHTTPRequestHandler, HTTPServer
+﻿from http.server import BaseHTTPRequestHandler, HTTPServer
 import json
 
 
@@ -18,7 +18,7 @@ class Handler(BaseHTTPRequestHandler):
         elif self.path == "/health":
 
             response = {
-                "status": "ok"
+                "status": "error"
             }
 
             self.send_response(200)
